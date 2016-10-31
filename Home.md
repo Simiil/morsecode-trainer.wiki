@@ -19,6 +19,11 @@ Supports ITU Morsecode, later maybe Morse and Gerke
 
 ![Mockup UI Mobile v1.1 ](https://raw.githubusercontent.com/Simiil/morsecode-trainer/master/media/mockups/MorseCodeTrainer-Mockup-mobile-v1.1.jpg)
 
+## Logo
+
+![Logo](https://raw.githubusercontent.com/Simiil/morsecode-trainer/master/media/logo/morsecodetrainer_logo_scribble.jpg)
+
+
 ## Conventions
 
 JS Datatype of morsecode characters:
