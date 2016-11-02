@@ -1,7 +1,7 @@
 ## Overview
 A trainer for absolute beginners in morsecode who want to lerne the morse alphabet.
 
-## Preconditions
+## Scope
 
 Supports ITU Morsecode, later maybe Morse and Gerke
 
@@ -22,16 +22,3 @@ Supports ITU Morsecode, later maybe Morse and Gerke
 ## Logo
 
 ![Logo](https://raw.githubusercontent.com/Simiil/morsecode-trainer/master/media/logo/morsecodetrainer_logo_scribble.jpg)
-
-
-## Conventions
-
-JS Datatype of morsecode characters:
-
-```javascript
-var itu = {
-        A: ".-",
-        B: "-...",
-        ...
-    };
-```
